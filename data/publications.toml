@@ -96,25 +96,22 @@
 #   templates/macros.html     - render_paper() macro used by research.html
 #   sass/_main.scss           - publication card layout (".paper-card-detailed" etc.)
 
-# --- Pending publication -------------------------------------------------------
-#
-# Keep this block commented until public disclosure is approved by the author
-# team. Do not add the private manuscript ID or submission correspondence here.
-# Confirm the domain, tags, corresponding-author marker, and public summary
-# before uncommenting. Add a DOI, image, and public links only when they exist.
-#
-# [[publications]]
-# title = "Toward decentralized proteome-guided precision oncology: a multicenter proteomic congruency study"
-# authors = "Lange, P. F., ... <u>Ergin, E. K.</u>, ... Droit, A."
-# venue = "Journal of Proteome Research"
-# domain = "cancer-biology"
-# year = 2026
-# type = "journal"
-# status = "under-review"
-# access = "closed"
-# tag = "NA"
-# tags = ["proteomics", "cancer-biology", "precision-oncology"]
-# tldr = "Add an approved public summary based on the abstract before uncommenting."
+[[publications]]
+title = "Toward Decentralized Proteome-Guided Precision Oncology: A Multicenter Proteomic Congruency Study"
+authors = "Roux-Dalvai, F., ... <u>Ergin, E. K.</u>, ... Lange, P. F."
+venue = "Journal of Proteome Research"
+domain = "cancer-biology"
+year = 2026
+type = "journal"
+status = "published"
+access = "open-access"
+doi = "10.1021/acs.jproteome.6c00636"
+tag = "NA"
+tags = ["proteomics", "cancer-biology", "pediatric-cancer", "precision-oncology", "mass-spectrometry", "cell-lines", "leukemia"]
+links = [
+    { label = "Paper", url = "https://doi.org/10.1021/acs.jproteome.6c00636" }
+]
+tldr = "PROFYLE, a driver project of the Canadian Pediatric Cancer Network ACCESS, offers molecular profiling to young people with cancer when conventional treatment options are exhausted. Proteomics complements its genomic and transcriptomic profiling, but offering it across the country needs laboratories with different mass spectrometry platforms to produce data that agree. Four mass spectrometry facilities in Canada analyzed the same leukemia and solid tumor cell lines with their own workflows, and all produced reproducible, congruent proteomes that resolved biologically distinct tumor profiles. Detecting peptideins encoded by noncanonical open reading frames still depended on ultrasensitive platforms, a point to plan for in decentralized studies of the dark proteome. A formalin-fixed paraffin-embedded pediatric biopsy also gave congruent measurements of cancer-associated proteins and therapeutically relevant targets."
 
 
 [[publications]]

@@ -49,6 +49,7 @@ software = ["HarmonizePy", "loqculate"]
 topic = "Pediatric cancer multi-omics"
 desc = "Proteomics and phosphoproteomics of childhood leukemia, xenograft models, and the PROFYLE precision oncology program."
 papers = [
+    { name = "Multicenter congruency (Roux-Dalvai et al.)", venue = "J. Proteome Res., 2026", url = "https://doi.org/10.1021/acs.jproteome.6c00636" },
     { name = "PROFYLE (Barnabas et al.)", venue = "EMBO Mol. Med., 2025", url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC11982353/" },
     { name = "ALL proteomics (Lorentzian et al.)", venue = "Nature Comms., 2023", url = "https://www.nature.com/articles/s41467-023-42701-9" },
     { name = "PDX models (Uzozie et al.)", venue = "J. Exp. Clin. Cancer Res., 2021", url = "https://link.springer.com/article/10.1186/s13046-021-01835-8" },

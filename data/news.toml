@@ -31,25 +31,46 @@
 # preprints, talks, and other events stay at `main-page = 0`; the projects page
 # and /news carry them. Keep the homepage to the five or so most recent
 # career-level events, and unflag the oldest when a new one is added.
-# Keep entries newest first. Use concise, factual content and link the relevant
-# public project, publication, or organization when a stable URL exists.
-# For software updates, include a confirmed event-time version inline as
-# `(vX.Y.Z)`. Keep that historical version unchanged when the project advances.
+# Keep entries newest first.
+#
+# -- Writing an entry ------------------------------------------------------------
+#
+#   Length   - One event, one sentence, at most 25 words of visible text (tags
+#              and URLs do not count). Details belong on the project card, the
+#              publication card, or a blog post.
+#   Shape    - Open with a past-tense verb (Published, Released, Open-sourced,
+#              Started, Founded, Submitted, Co-authored). Name the subject, then
+#              say what it is in ten words or fewer.
+#   Links    - Link the subject once, to its most stable public URL: the DOI for
+#              a paper, the registry page for a package release, the repository
+#              for an open-source release, and the card (/projects/#project-<slug>)
+#              for a private project. At most two links per entry; drop a
+#              trailing "GitHub" link when the first link already leads there.
+#   Facts    - State what was true on the entry's date and nothing that drifts:
+#              no running counts ("fifth paper"), star counts, or current status.
+#              For software, give the confirmed event-time version inline as
+#              `(vX.Y.Z)` and keep it unchanged when the project advances.
 #
 # Homepage renders entries with main-page = 1.
 # /news page renders all entries, newest first.
 
 [[news]]
+date = "12/2026"
+type = "publication"
+main-page = 1
+content = """Co-authored the PROFYLE multicenter proteomic congruency study (Roux-Dalvai et al.), published in the <a href='https://doi.org/10.1021/acs.jproteome.6c00636'>Journal of Proteome Research</a>: congruent proteomes across four Canadian facilities."""
+
+[[news]]
 date = "11/2026"
 type = "release"
 main-page = 0
-content = "Open-sourced <a href='https://github.com/Zenteomics/kanit'>kanit</a> (v0.7.0), the first public tool from <a href='https://zenteomics.com/'>Zenteomics</a>: a workflow engine for one Linux workstation that runs each step within its CPU and memory request and keeps every attempt on record."
+content = "Open-sourced <a href='https://github.com/Zenteomics/kanit'>kanit</a> (v0.7.0), the first public <a href='https://zenteomics.com/'>Zenteomics</a> tool: a resource-aware workflow engine for one Linux workstation."
 
 [[news]]
 date = "11/2026"
 type = "project"
 main-page = 0
-content = "<a href='/projects/#project-zamf'>zamf</a> (v0.3.0) now reads, checks, filters, sorts, and repairs SAM and BAM files in about 1 MiB of working memory. The source stays private while it is in development."
+content = "Extended <a href='/projects/#project-zamf'>zamf</a> (v0.3.0) to read, check, filter, sort, and repair SAM and BAM files in about 1 MiB of memory."
 
 [[news]]
 date = "08/2026"
@@ -162,7 +183,7 @@ content = """Fifth co-authored paper (PROFYLE) by Barnabas et al. published in <
 [[news]]
 date = "04/2025"
 type = "milestone"
-main-page = 1
+main-page = 0
 content = "Successfully defended PhD dissertation without revisions. Thesis deposited to <a href='https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0448334'>UBC Library</a>."
 
 [[news]]
