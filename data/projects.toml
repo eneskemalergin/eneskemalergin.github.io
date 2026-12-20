@@ -134,7 +134,7 @@ domain = "data-analysis"
 source = "langelab"
 status = "stable"
 stars = 3
-version = "0.99.1"
+version = "1.0.0"
 language = "R"
 pub = "planned"
 access = "public"
@@ -194,7 +194,7 @@ access = "public"
 image = "projects/pxaudit.png"
 tag = "pxaudit"
 tags = ["proteomics", "metadata", "open-data", "cli"]
-desc = "Command-line tool that grades PRIDE datasets for reuse on six FAIR-readiness tiers and a quantification-readiness axis."
+desc = "Command-line tool that grades PRIDE datasets for reuse on a seven-level FAIR tier and a separate quantification-readiness tier."
 github = "https://github.com/LangeLab/PXAudit"
 pkg = "https://pypi.org/project/pxaudit/"
 docs = "https://github.com/LangeLab/PXAudit/wiki"
@@ -271,7 +271,7 @@ domain = "data-analysis"
 source = "langelab"
 status = "active"
 stars = 2
-version = "0.0.4"
+version = "0.1.0"
 language = "Python"
 pub = "published"
 access = "public"
@@ -281,6 +281,8 @@ tags = ["proteomics", "proteoforms", "statistics", "missing-data"]
 desc = "Finds peptides that diverge from the rest of their protein across conditions and groups them into differential proteoforms, accounting for imputed values."
 github = "https://github.com/eneskemalergin/ProteoForge"
 analysis = "https://github.com/LangeLab/ProteoForge_Analysis"
+pkg = "https://pypi.org/project/proteoforge/"
+docs = "https://github.com/eneskemalergin/ProteoForge/wiki"
 paper = "https://pubs.acs.org/doi/10.1021/acs.jproteome.5c01235"
 
 [[projects]]
@@ -289,7 +291,7 @@ domain = "data-analysis"
 source = "personal"
 status = "active"
 stars = 6
-version = "0.4.1"
+version = "0.4.2"
 language = "Python"
 pub = "planned"
 access = "public"
@@ -313,8 +315,9 @@ access = "public"
 image = "projects/mzarc.png"
 tag = "mzarc"
 tags = ["mass-spectrometry", "mzml", "compression", "codec"]
-desc = "Compression for mzML that can keep the file byte-exact, in about 1 MiB of memory."
+desc = "Research codec for mzML: archives that restore the file byte for byte, smaller than xz -6 and decoded in under 5 MiB of memory."
 github = "https://github.com/eneskemalergin/mzarc"
+docs = "https://github.com/eneskemalergin/mzarc/wiki"
 
 [[projects]]
 title = "mzValidate"
@@ -329,7 +332,7 @@ access = "public"
 image = "projects/mzvalidate.png"
 tag = "mzvalidate"
 tags = ["mass-spectrometry", "mzml", "validator", "cli"]
-desc = "One-pass, streaming mzML validator in Zig."
+desc = "Streaming mzML validator in Zig: checks XML, structure, binary arrays, indexes, CV terms, and references in one pass, without a DOM."
 github = "https://github.com/eneskemalergin/mzValidate"
 
 [[projects]]
@@ -354,15 +357,15 @@ title = "zmz"
 domain = "standards"
 source = "personal"
 status = "active"
-stars = 1
-version = "0.2.0"
+stars = 2
+version = "0.4.0"
 language = "Zig"
 pub = "na"
 access = "public"
 image = "projects/zmz.png"
 tag = "zmz"
 tags = ["mass-spectrometry", "mzml", "parser", "performance", "library"]
-desc = "mzML reader and writer for Zig that streams any file size in a few MiB of memory, with indexed lookup and MS-Numpress arrays."
+desc = "mzML and MGF reader and writer for Zig that streams any file size in a few MiB of memory, with indexed lookup and MS-Numpress arrays."
 github = "https://github.com/eneskemalergin/zmz"
 docs = "https://github.com/eneskemalergin/zmz/wiki"
 
@@ -379,7 +382,7 @@ access = "public"
 image = "projects/z-fastq.png"
 tag = "zfastq"
 tags = ["bioinformatics", "fastq", "simd", "performance", "cli"]
-desc = "Count, check, sample, interleave, and trim paired FASTQ in small, predictable memory, from one static binary."
+desc = "Count, check, sample, interleave, trim, and QC paired FASTQ in small, predictable memory, from one static binary."
 github = "https://github.com/eneskemalergin/z-fastq"
 docs = "https://github.com/eneskemalergin/z-fastq/wiki"
 
@@ -389,7 +392,7 @@ domain = "core-tooling"
 source = "zenteomics"
 status = "active"
 stars = 1
-version = "0.11.0"
+version = "0.8.0"
 language = "Zig"
 pub = "na"
 access = "public"
@@ -405,7 +408,7 @@ title = "zipir"
 domain = "core-tooling"
 source = "personal"
 status = "active"
-stars = 2
+stars = 3
 version = "0.5.0"
 language = "Zig"
 pub = "na"
@@ -413,9 +416,26 @@ access = "public"
 image = "projects/zipir.png"
 tag = "zipir"
 tags = ["compression", "file-formats", "library"]
-desc = "gzip, zlib, DEFLATE, and BGZF for Zig in fixed, caller-owned memory, with no dependencies."
+desc = "gzip, zlib, DEFLATE, zstd, BGZF, and tar for Zig in fixed, caller-owned memory, with no dependencies."
 github = "https://github.com/eneskemalergin/zipir"
 docs = "https://github.com/eneskemalergin/zipir/wiki"
+
+[[projects]]
+title = "zpx"
+domain = "core-tooling"
+source = "personal"
+status = "active"
+stars = 1
+version = "0.2.0"
+language = "Zig"
+pub = "na"
+access = "public"
+image = "projects/zpx.png"
+tag = "zpx"
+tags = ["proteomics", "peptides", "digestion", "fasta"]
+desc = "Digestion, decoys, and database checks that turn a protein FASTA into exactly defined peptide sets."
+github = "https://github.com/eneskemalergin/zpx"
+docs = "https://github.com/eneskemalergin/zpx/wiki"
 
 [[projects]]
 title = "z-xml"
@@ -472,7 +492,7 @@ domain = "standards"
 source = "personal"
 status = "wip"
 stars = 0
-version = "0.1.1"
+version = "0.3.0"
 language = "Zig"
 pub = "na"
 access = "private"
@@ -482,21 +502,6 @@ tag = "mzbridge"
 tags = ["mass-spectrometry", "vendor-formats", "mzml", "conversion", "reverse-engineering"]
 desc = "Reads Thermo .raw files and Bruker timsTOF .d directories without the vendor DLL or .NET, and writes indexed mzML."
 github = "https://github.com/eneskemalergin/mzBridge"
-
-[[projects]]
-title = "zpx"
-domain = "core-tooling"
-source = "personal"
-status = "wip"
-stars = 0
-language = "Zig"
-pub = "na"
-access = "private"
-private_reason = "in-development"
-image = "projects/zpx.png"
-tag = "zpx"
-tags = ["proteomics", "peptides", "digestion", "fasta"]
-desc = "Digestion, decoys, and database checks that turn a protein FASTA into exactly defined peptide sets."
 
 [[projects]]
 title = "zigR"
@@ -511,7 +516,7 @@ access = "public"
 image = "projects/zigr.png"
 tag = "zigr"
 tags = ["r", "zig", "language-binding"]
-desc = "Bridge for calling Zig code from R."
+desc = "Zig bindings for R's C API, with compile checks for Linux, macOS, and Windows R extensions from one Zig toolchain."
 github = "https://github.com/eneskemalergin/zigr"
 
 [[projects]]
