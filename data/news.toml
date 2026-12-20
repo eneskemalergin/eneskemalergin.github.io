@@ -57,6 +57,12 @@
 [[news]]
 date = "12/2026"
 type = "publication"
+main-page = 0
+content = """Co-authored the <a href='/research/#pub-paired-proteomic-profiling-of-placental-tissue-and-maternal-plasma-extracellular-vesicles-identifies-candidate-blood-biomarkers-of-acute-chorioamnionitis'>acute chorioamnionitis biomarker study</a>, submitted to the <em>American Journal of Obstetrics and Gynecology</em>: paired proteomics of placental tissue and maternal plasma extracellular vesicles."""
+
+[[news]]
+date = "12/2026"
+type = "publication"
 main-page = 1
 content = """Co-authored the PROFYLE multicenter proteomic congruency study (Roux-Dalvai et al.), published in the <a href='https://doi.org/10.1021/acs.jproteome.6c00636'>Journal of Proteome Research</a>: congruent proteomes across four Canadian facilities."""
 

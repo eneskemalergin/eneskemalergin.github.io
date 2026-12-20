@@ -76,15 +76,16 @@
 #
 #   Domain:     proteomics, bioinformatics, computational-biology, cancer-biology,
 #               virology
-#   Disease:    pediatric-cancer, leukemia
+#   Disease:    pediatric-cancer, leukemia, chorioamnionitis
 #   Model:      pdx-models, cell-lines
 #   Methods:    mass-spectrometry, statistics, equivalence-testing, imputation,
 #               enrichment, docking, virtual-screening, genomics,
-#               phosphoproteomics, quantification
+#               phosphoproteomics, quantification, elisa
 #   Topics:     proteoforms, ptm, n-termini, drug-response, precision-oncology,
-#               data-analysis, peptide-analysis
+#               data-analysis, peptide-analysis, biomarkers
 #   Tech:       shiny, web-app, visualization
-#   Specific:   cchfv, protease, antivirals, microscale
+#   Specific:   cchfv, protease, antivirals, microscale, placenta,
+#               extracellular-vesicles
 #
 # --- Tag frequency --------------------------------------------------------------
 #   Tags are tallied across all publications by build.sh into
@@ -95,6 +96,20 @@
 #   templates/research.html   - publications tab, legend, year grouping, tag cloud
 #   templates/macros.html     - render_paper() macro used by research.html
 #   sass/_main.scss           - publication card layout (".paper-card-detailed" etc.)
+
+[[publications]]
+title = "Paired Proteomic Profiling of Placental Tissue and Maternal Plasma Extracellular Vesicles Identifies Candidate Blood Biomarkers of Acute Chorioamnionitis"
+authors = "Jayousi, F., <u>Ergin, E. K.</u>, Moore, M., Stockert, F., Lange, P. F., Terry, J.*"
+venue = "American Journal of Obstetrics and Gynecology"
+domain = "proteomics"
+year = 2026
+type = "journal"
+status = "under-review"
+access = "closed"
+tag = "NA"
+tags = ["proteomics", "mass-spectrometry", "elisa", "biomarkers", "extracellular-vesicles", "placenta", "chorioamnionitis"]
+tldr = "Acute chorioamnionitis (AC) raises the risk of preterm birth and maternal and infant morbidity, but is confirmed only after delivery and lacks a specific blood test. Mass spectrometry profiled extracellular vesicle (EV)-enriched maternal plasma and matched placental tissue from pregnancies with and without AC. QuEStVar equivalence testing showed about two thirds of placental proteins unchanged in AC, while the EV proteome changed, led by acute-phase proteins such as CRP. PAEP (glycodelin) and FETUB (fetuin-B) were higher in AC plasma EVs but lower in AC placental tissue, suggesting altered release rather than increased placental expression. ELISA confirmed the plasma increases of CRP, PAEP, and FETUB; because CRP rises with any inflammation, PAEP and FETUB are the more promising candidates for a prenatal blood test for AC."
+
 
 [[publications]]
 title = "Toward Decentralized Proteome-Guided Precision Oncology: A Multicenter Proteomic Congruency Study"
